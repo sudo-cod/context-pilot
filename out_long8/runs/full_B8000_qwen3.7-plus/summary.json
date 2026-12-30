@@ -1,0 +1,15 @@
+{
+ "policy": "full",
+ "budget": 8000,
+ "model": "qwen3.7-plus",
+ "n": 100,
+ "accuracy": 1.0,
+ "answered": 1.0,
+ "tool_calls": 20.85,
+ "evidence_found": 1.0,
+ "evidence_in_context": 1.0,
+ "input_tokens": 321125.68,
+ "output_tokens": 1217.35,
+ "controller_ms_per_step": 0.02119824851587165,
+ "llm_seconds_per_task": 48.42400078197001
+}

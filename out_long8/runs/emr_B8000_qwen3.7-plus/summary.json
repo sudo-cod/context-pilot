@@ -1,0 +1,15 @@
+{
+ "policy": "emr",
+ "budget": 8000,
+ "model": "qwen3.7-plus",
+ "n": 100,
+ "accuracy": 1.0,
+ "answered": 1.0,
+ "tool_calls": 20.02,
+ "evidence_found": 1.0,
+ "evidence_in_context": 0.97,
+ "input_tokens": 285656.58,
+ "output_tokens": 1168.5,
+ "controller_ms_per_step": 3.864834471939782,
+ "llm_seconds_per_task": 46.370481242840015
+}

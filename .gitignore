@@ -1,0 +1,12 @@
+# Real factory data and anything derived from it (not for publication)
+data.xlsx
+*/llm_cache/
+*/trajectories.jsonl
+# Per-scenario run logs embed the raw factory records; keep only summaries
+out_long8/runs/*/[0-9]*.json
+# Other scales (this repo is the scale-8 N=100 experiment)
+out/
+out_long/
+out_long16/
+__pycache__/
+*.pyc
